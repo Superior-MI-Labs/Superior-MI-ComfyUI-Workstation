@@ -1,6 +1,6 @@
 # ComfyUI Workstation coding contract
 
-Read README.md, ARCHITECTURE.md, CHARACTERS.md and PORTABILITY.md; inspect live relevant branch and any active refactor before changes. ComfyUI owns actual execution, Workstation owns preparation and presentation; preserve one Blueprint system, one component/model authority and one Character library. Do not create a shadow graph runtime.
+Inspect the live relevant branch, source/tests and active refactor. Use README setup and applicable ARCHITECTURE.md sections; CHARACTERS.md for character/library work, PORTABILITY.md for platform, installation or packaging work. ComfyUI owns actual execution, Workstation owns preparation and presentation; preserve one Blueprint system, one component/model authority and one Character library. Do not create a shadow graph runtime.
 
 Use existing automated tests, compile/shell/JSON/package checks and isolated local diagnostics from the repository's release procedure. Distinguish app startup, generated graph handoff, hardware-specific real generation and packaging qualification. Do not download large models, modify host installation or publish releases without applicable approval.
 
